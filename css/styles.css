@@ -475,6 +475,35 @@ main {
     padding: 17px 18px;
     flex-wrap: wrap
   }
+
+.education-panel {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.education-logo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.education-details h3 {
+  margin: 0 0 6px;
+}
+
+@media (max-width: 680px) {
+  .education-logo {
+    width: 75px;
+    height: 75px;
+  }
+
+  .education-panel {
+    gap: 16px;
+  }
+}
 }
 
 @media(prefers-reduced-motion:reduce) {
