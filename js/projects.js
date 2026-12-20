@@ -38,6 +38,7 @@ const featured = [
     poster: 'videos/mips-ball-game.jpg',
     demoPage: root + 'mipsballgame#gameplay-demo'
   }
+  
 ];
 const projects = [
   {
@@ -72,6 +73,13 @@ const projects = [
     tags: ['Java', 'Backtracking', 'DFS']
  
   },
+  {
+  repo: 'MiniShell',
+  title: 'Unix-Style Shell',
+  category: 'Systems programming',
+  description: 'A Unix-style command-line shell written in C that supports command pipelines, I/O redirection, built-in commands, and child-process management using POSIX system calls.',
+  tags: ['C', 'POSIX', 'Process management', 'IPC']
+},
   {
     repo: 'sushiapp',
     title: 'SushiApp',
