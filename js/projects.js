@@ -98,5 +98,6 @@ const earlier = [
   },
 ];
 // These are profile/configuration, a classroom test fork, and this portfolio itself, not standalone projects.
-const excluded = new Set([`${USER}.github.io`, 'testrepo', 'dommomma', 'github-assignment', USER]);
+// c-for-noobs has its own spotlight section in index.html, so it is skipped here to avoid a duplicate card.
+const excluded = new Set([`${USER}.github.io`, 'testrepo', 'dommomma', 'github-assignment', 'c-for-noobs', USER]);
 
